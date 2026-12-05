@@ -1,0 +1,8 @@
+Εικόνες των παραστατικών (PNG, ιδανικά με διάφανο φόντο):
+  header.png     – κεφαλίδα με τα δύο σήματα και το "Porsche Club Greece" (HeaderImage)
+  signature.png  – υπογραφή ταμία (SignatureImage)
+  stamp.png      – σφραγίδα, αν θέλετε (StampImage)
+  president.png  – υπογραφή προέδρου για τα εντάλματα, αν θέλετε (PresidentSignatureImage)
+
+Μπορούν να μπουν είτε εδώ είτε στο Έγγραφα\PorscheClubReceipts\Assets\
+(ο φάκελος στα Έγγραφα έχει προτεραιότητα).

@@ -1,0 +1,48 @@
+{
+  // ---------- Έκδοση ρυθμίσεων ----------
+  // Σε κάθε αλλαγή αυτού του αρχείου στο project, αυξήστε τον αριθμό (3 → 4 …).
+  // Κατά την εκκίνηση, αν το club.json στα Έγγραφα έχει μικρότερη ή καμία έκδοση,
+  // αντικαθίσταται από αυτό (και το παλιό φυλάγεται ως .bak). Ίδια ή μεγαλύτερη: δεν αλλάζει τίποτα.
+  "ConfigVersion": 3,
+
+  // ---------- Κεφαλίδα παραστατικών ----------
+  // Η κεφαλίδα με τα δύο σήματα και το "Porsche Club Greece" είναι μία εικόνα
+  "HeaderImage": "Assets/header.png",
+  "ClubName": "ΕΛΛΗΝΙΚΗ ΛΕΣΧΗ PORSCHE",
+  // Έως 3 γραμμές κάτω από το όνομα
+  "HeaderLines": [
+    "Μη Κερδοσκοπικό Σωματείο / Non-profit Association",
+    "Ζαγοράς 1 - Τ.Κ. 133 41 - Άνω Λιόσια",
+    "ΑΦΜ / VAT No.: 999379534  |  ΔΟΥ / Tax Office: ΚΕΦΟΔΕ ΑΤΤΙΚΗΣ"
+  ],
+  "FooterNote": "Εσωτερικό παραστατικό διαχείρισης / Internal accounting voucher",
+
+  // ---------- Υπογραφές / σφραγίδα (PNG με διάφανο φόντο, κενό "" = χωρίς) ----------
+  "SignatureImage": "Assets/signature.png",             // Ταμίας (και στα δύο παραστατικά)
+  "StampImage": "Assets/stamp.png",                     // Σφραγίδα (απόδειξη είσπραξης)
+  "PresidentSignatureImage": "Assets/president.png",    // Πρόεδρος (ένταλμα πληρωμής)
+
+  // ---------- Αρίθμηση: ΠΡΟΘΕΜΑ-ΕΤΟΣ-ΑΑΑΑ, ξεκινά από 1 κάθε χρόνο ----------
+  "ReceiptPrefix": "ΕΙΣ",
+  "PaymentPrefix": "ΠΛΗ",
+  // Αν συνεχίζετε από χειρόγραφο μπλοκ: έτος και πρώτοι αριθμοί για εκείνο το έτος (0 = δεν ισχύει)
+  "NumberingStartYear": 0,
+  "FirstReceiptNo": 1,
+  "FirstPaymentNo": 1,
+
+  // ---------- Email ----------
+  "SenderEmail": "contact@porscheclubhellas.gr",
+  "CcEmail": "porscheclubgreece@gmail.com",
+  // Πεδία: {FirstName} {LastName} {Name} {MemberNo} {DocNo} {Amount} {AmountWords} {Reason} {Date} {ClubName}
+  "SubjectPrefix": "Απόδειξη πληρωμής event: ",
+  "EmailBody": "Αγαπητέ/ή {FirstName} {LastName},\n\nΣας επισυνάπτουμε την απόδειξη είσπραξης αρ. {DocNo} ποσού {Amount} για «{Reason}».\n\nΕυχαριστούμε θερμά.\n\nΜε εκτίμηση,\n{ClubName}",
+  "PaymentSubjectPrefix": "Ένταλμα πληρωμής: ",
+  "PaymentEmailBody": "Καλησπέρα σας,\n\nΣας επισυνάπτουμε το ένταλμα πληρωμής αρ. {DocNo} ποσού {Amount} για «{Reason}».\n\nΜε εκτίμηση,\n{ClubName}",
+  // "Auto" = φόρτωση στο πρόγραμμα email με συνημμένο, "Manual" = πάντα η φόρμα αντιγραφής
+  "EmailMethod": "Auto",
+
+  // ---------- Εκτύπωση / δεδομένα ----------
+  // true = σελίδα A4 με πρωτότυπο + αντίγραφο αρχείου (δύο A5)
+  "PrintCopy": true,
+  "DataFolder": ""
+}
